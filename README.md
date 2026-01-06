@@ -1,2 +1,3 @@
 # codexnew
-buat aplikasi akuntansi
+# Project Akuntansi
+Initial setup
